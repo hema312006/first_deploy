@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Quote Generator</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 100px;
+      background: #f5f5f5;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #quote {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>AI Quote Generator</h1>
+  <button onclick="generateQuote()">Generate Quote</button>
+  <div id="quote"></div>
+
+  <script>
+    const quotes = [
+      "Success is not final, failure is not fatal.",
+      "Believe you can and you're halfway there.",
+      "Dream big and dare to fail.",
+      "Stay hungry, stay foolish.",
+      "Do something today that your future self will thank you for."
+    ];
+
+    function generateQuote() {
+      const random = quotes[Math.floor(Math.random() * quotes.length)];
+      document.getElementById("quote").innerText = random;
+    }
+  </script>
+
+</body>
+</html>
